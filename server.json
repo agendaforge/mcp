@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.agendaforge/agendaforge",
+  "description": "Event management for organizers: events, sessions, speakers, agendas, forms, approval-gated writes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agendaforge.app",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agendaforge.app/mcp"
+    }
+  ]
+}

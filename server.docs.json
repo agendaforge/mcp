@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.agendaforge/docs",
+  "description": "Search and fetch AgendaForge public documentation and marketing content. No authentication needed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agendaforge.app/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.agendaforge.app/mcp/docs"
+    }
+  ]
+}
