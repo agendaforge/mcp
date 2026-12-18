@@ -16,6 +16,16 @@ https://mcp.agendaforge.app/mcp
 - **Read-only variant:** `https://mcp.agendaforge.app/mcp/readonly` exposes only the read tools.
 - Anonymous `initialize` and `tools/list` are supported so agents can inspect the catalog before authenticating. `tools/call` always requires auth.
 
+## Gemini CLI
+
+This repository is also a [Gemini CLI](https://github.com/google-gemini/gemini-cli) extension. Install it, then sign in once:
+
+```
+gemini extensions install https://github.com/agendaforge/mcp
+```
+
+Inside Gemini CLI, run `/mcp auth agendaforge` to sign in to AgendaForge in your browser. The extension adds the main server above and a short `GEMINI.md` context file.
+
 ## Public docs server
 
 ```
