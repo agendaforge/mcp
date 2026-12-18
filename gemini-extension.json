@@ -1,0 +1,11 @@
+{
+  "name": "agendaforge",
+  "version": "1.0.0",
+  "description": "Run your events from Gemini CLI: sessions, agenda, speakers, sponsors, forms, attendees and email in AgendaForge. By default, writes wait for a person to approve them.",
+  "mcpServers": {
+    "agendaforge": {
+      "httpUrl": "https://mcp.agendaforge.app/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
